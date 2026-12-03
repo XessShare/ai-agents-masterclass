@@ -1,90 +1,71 @@
-<h1 align="center">AI Agents Masterclass</h1>
+# AI Agents Masterclass
 
-<p align="center">
-  Artificial Intelligence is the #1 thing for all developers to spend their time on now.
-  The problem is, most developers aren't focusing on AI agents, which is the real way to unleash the full power of AI.
-  This is why I'm creating this AI Agents Masterclass - so I can show YOU how to use AI agents to transform
-  businesses and create incredibly powerful software like I've already done many times! 
-</p>
+Praxisnahe Beispiele für KI-Agenten: vom ersten Agenten mit eigener Tool-Schleife über RAG und LangGraph
+bis zu lokalen Modellen und No-Code-Workflows mit n8n. Dazu eine geprüfte Bibliothek mit Lernpfad,
+Tool-Radar, Newsletter und Video-Skripten.
 
-> **Stand Dezember 2026 (Branch `modernize-2026`):** Die Ordner unten zeigen den Stand der Videos von 2024.
+> **Stand Dezember 2026:** Die nummerierten Ordner zeigen den Stand von 2024.
 > Was davon heute noch gilt, was ersetzt wurde und welche Tools geprüft sind, steht in der **[Bibliothek](bibliothek/README.md)**
 > ([Index](bibliothek/INDEX.md) · [Tool-Radar](bibliothek/20-tools/TR-000-tool-radar.md)).
 > Das aktuelle Einstiegsbeispiel liegt in **[`11-claude-agent-2026`](11-claude-agent-2026/README.md)**.
 
-<p align="center" style="margin-top: 25px">
-  <a href="#what-are-ai-agents"><strong>What are AI Agents?</strong></a> ·
-  <a href="#how-this-repo-works"><strong>How this Repo Works</strong></a> ·
-  <a href="#instructions-to-follow-along"><strong>Instructions to Follow Along</strong></a>
-</p>
-<br/>
+## Was ist ein KI-Agent?
 
-## What are AI Agents?
-
-AI agents are simply Large Language Models that have been given the ability to interact with the outside world. They
-can do things like draft emails, book appointments in your CRM, create tasks in your task management software, and
-really anything you can dream of! I hope that everything I show here can really help you dream big
-and create incredible things with AI!
-
-AI agents can be very powerful without having to create a lot of code. That doesn't mean there isn't room though
-to create more complex applications to tie together many different agents to accomplish truly incredible things!
-That's where we'll be heading with this masterclass and I really look forward to it!
-
-At its core, an AI agent is a loop:
+Ein KI-Agent ist ein Sprachmodell, das mit der Außenwelt interagieren darf: E-Mails entwerfen, Termine im CRM
+anlegen, Aufgaben im Projekt-Tool erstellen und vieles mehr. Im Kern ist jeder Agent eine Schleife:
 
 ```
-User ─▶ LLM ─▶ tool call? ──yes──▶ run tool ──▶ result back to LLM (repeat)
-                   │
-                   no
-                   ▼
-                 answer
+Nutzer ─▶ LLM ─▶ Tool-Aufruf? ──ja──▶ Tool ausführen ──▶ Ergebnis zurück ans LLM (wiederholen)
+                     │
+                    nein
+                     ▼
+                  Antwort
 ```
 
-<br/>
+Für einfache Agenten braucht es wenig Code. Mehrere Agenten zu größeren Anwendungen zu verbinden,
+ist der nächste Schritt, und genau dahin führt der [Lernpfad](bibliothek/INDEX.md).
 
-## How this Repo Works
+## Aufbau des Repos
 
-Each week there will be a new video for my AI Agents Masterclass! Each video will have its own folder
-in this repo, starting with [/1-first-agent/](/1-first-agent) for the first video in the masterclass
-where I create our very first AI agent! 
+| Bereich | Inhalt |
+|---|---|
+| `1-…` bis `11-…` | Nummerierte Beispiele in Lernreihenfolge, beginnend mit [`1-first-agent`](1-first-agent) |
+| Ordner ohne Nummer | Ergänzende Beispiele (n8n, lokaler KI-Stack, Pydantic AI, Frontends …) |
+| [`bibliothek/`](bibliothek/README.md) | Lernpfad, Tool-Radar, Newsletter und Video-Skripte, jeweils mit Quellen und Datum |
 
-Any folder that starts with a number is for a masterclass video. The other folders are for other content
-on my YouTube channel. The other content goes very well with the masterclass series (think of it as
-supplemental material) which is why it is here too!
+Jeder Ordner ist ein eigenständiges Projekt mit eigener `requirements.txt` bzw. `package.json` und `.env.example`.
 
-The code in each folder will be exactly what I used/created in the accompanying masterclass video.
+## Beispiele ausführen
 
-<br/>
+Voraussetzungen: [Git](https://git-scm.com/) und [Python mit pip](https://www.python.org/downloads/). Funktioniert unter Windows, Linux und macOS.
 
-## Instructions to Follow Along
+1. Repo klonen und in den gewünschten Ordner wechseln:
+   ```bash
+   git clone https://github.com/XessShare/ai-agents-masterclass.git
+   cd ai-agents-masterclass
+   ```
+2. Im Ordner `.env.example` nach `.env` kopieren und die nötigen API-Keys und Einstellungen eintragen
+   (Beispiel: [`1-first-agent/.env.example`](1-first-agent/.env.example)).
+3. Eine virtuelle Umgebung anlegen (einmalig, optional, aber empfohlen) und pro Ordner die Pakete installieren:
+   ```bash
+   python -m venv ai-agents-masterclass
 
-The below instructions assume you already have Git, Python, and Pip installed. If you do not, you can install
-[Python + Pip from here](https://www.python.org/downloads/) and [Git from here](https://git-scm.com/).
+   # Windows:
+   .\ai-agents-masterclass\Scripts\activate
 
-To follow along with any of my videos, first clone this GitHub repository, open up a terminal,
-and change your directory to the folder for the current video you are watching (example: 1st video is [/1-first-agent/](/1-first-agent)).
+   # macOS/Linux:
+   source ai-agents-masterclass/bin/activate
 
-The below instructions work on any OS - Windows, Linux, or Mac!
+   cd 1-first-agent   # oder ein anderer Ordner
+   pip install -r requirements.txt
+   ```
+4. Starten:
+   ```bash
+   python [skriptname].py
+   ```
+   Skripte mit Streamlit-Oberfläche startest du mit `streamlit run [skriptname].py`.
 
-You will need to use the environment variables defined in the .env.example file in the folder (example for the first video: [`1-first-agent/.env.example`](/1-first-agent/.env.example)) to set up your API keys and other configuration. Turn the .env.example file into a `.env` file, and supply the necessary environment variables.
+## Lizenz
 
-After setting up the .env file, run the below commands to create a Python virtual environment and install the necessary Python packages to run the code from the masterclass. Creating a virtual environment is optional but recommended! Creating a virtual environment for the entire masterclass is a one time thing. Make sure to run the pip install for each video though!
-
-```bash
-python -m venv ai-agents-masterclass
-
-# On Windows:
-.\ai-agents-masterclass\Scripts\activate
-
-# On MacOS/Linux: 
-source ai-agents-masterclass/bin/activate
-
-cd 1-first-agent (or whichever folder)
-pip install -r requirements.txt
-```
-
-Then, you can execute the code in the folder with:
-
-```bash
-python [script name].py
-```
+MIT, siehe [LICENSE](LICENSE). Der Ordner `local-ai-packaged` basiert auf dem
+[Self-hosted AI Starter Kit von n8n](https://github.com/n8n-io/self-hosted-ai-starter-kit) und steht unter Apache 2.0.

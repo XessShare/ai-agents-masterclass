@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-A collection of **independent, self-contained example projects** accompanying a YouTube "AI Agents Masterclass" series (fork of `coleam00/ai-agents-masterclass`). Numbered folders (`1-first-agent` … `10-deploy-ai-agent-langserve`) map to masterclass videos in order; un-numbered folders are supplemental videos. The code in each folder is meant to match what was shown in its video, so avoid sweeping refactors or "modernizing" across folders unless asked.
+A collection of **independent, self-contained example projects** for the "AI Agents Masterclass" (XessShare/ai-agents-masterclass; originally a fork, the original repo is the `upstream` remote). Numbered folders (`1-first-agent` … `10-deploy-ai-agent-langserve`) map to masterclass videos in order; un-numbered folders are supplemental videos. The code in each folder is meant to match what was shown in its video, so avoid sweeping refactors or "modernizing" across folders unless asked.
 
 There is no root build system, no shared package, no test suite, and no linter config (except `next lint` in the Next.js frontend). Each folder has its own `requirements.txt` / `package.json` and `.env.example`.
 

@@ -1,7 +1,7 @@
 """
 title: n8n Pipe Function
-author: Cole Medin
-author_url: https://www.youtube.com/@ColeMedin
+author: XessShare
+author_url: https://github.com/XessShare/ai-agents-masterclass
 version: 0.1.0
 
 This module defines a Pipe class that utilizes N8N for an Agent
