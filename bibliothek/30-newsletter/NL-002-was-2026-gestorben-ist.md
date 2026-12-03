@@ -35,11 +35,11 @@ Frameworks kommen und gehen, Protokolle bleiben. Für Agent ↔ Agent gibt es A2
 
 ## Betrifft das Repo?
 Ja, an drei Stellen:
-- `local-ai-packaged` enthält noch Flowise. Das Update kommt in Ausgabe #4.
+- `local-ai-packaged`: Flowise ist auf dem Branch `modernize-2026` bereits entfernt. Was der Stack jetzt enthält, kommt in Ausgabe #4.
 - `10-deploy-ai-agent-langserve` nutzt LangServe. Übung in LP-07: denselben Endpoint mit FastAPI nachbauen.
 - `local-swarm-agent` nutzt Swarm. Übung in LP-09: in eine Haupt-Agent-/Subagent-Struktur umbauen.
 
-Die alten Ordner bleiben als Referenz unverändert. Sie zeigen, was im Video von 2024 gezeigt wurde.
+Die beiden anderen Ordner bleiben als Referenz unverändert. Sie zeigen, was im Video von 2024 gezeigt wurde.
 
 ## Tool der Ausgabe
 **n8n 2.x** (TR-020): Es bleibt aktiv und deckt Integrationen und Trigger ab. Achtung: Die Lizenz ist die Sustainable Use License und damit **nicht OSI-Open-Source**.

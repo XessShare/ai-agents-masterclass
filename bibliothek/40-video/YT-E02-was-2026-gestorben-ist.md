@@ -22,7 +22,7 @@ tags: video, meiden, migration
 ## 1:15 Flowise (2 Min.)
 - Code-Freeze 29.07.2026, archiviert, EOL 31.08.2026 (TR-021).
 - Begründung des Teams: Entwickler wechseln zu Coding-Agenten.
-- *Im Repo zeigen:* `local-ai-packaged/docker-compose.yml`, der Flowise-Service.
+- *Im Repo zeigen:* `git diff main -- local-ai-packaged/docker-compose.yml`: der entfernte Flowise-Service.
 - Ersatz: n8n für Trigger und Integrationen (TR-020), Agenten-Logik in Code. Langflow nur beobachten, Flowise-Exporte sind nicht importierbar (TR-022).
 
 ## 3:15 AutoGen (1:30 Min.)

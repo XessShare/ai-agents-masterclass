@@ -1,16 +1,10 @@
-<div align="center">
-  <a href="https://www.youtube.com/channel/UCMwVTLZIRRUyyVrkjDpn4pA">
-    <img alt="AI Agents Masterclass" src="https://i.imgur.com/8Gr2pBA.png">
-    <h1 align="center">AI Agents Masterclass</h1>
-  </a>
-</div>
+<h1 align="center">AI Agents Masterclass</h1>
 
 <p align="center">
   Artificial Intelligence is the #1 thing for all developers to spend their time on now.
   The problem is, most developers aren't focusing on AI agents, which is the real way to unleash the full power of AI.
   This is why I'm creating this AI Agents Masterclass - so I can show YOU how to use AI agents to transform
   businesses and create incredibly powerful software like I've already done many times! 
-  Click the image or link above to go to the masterclass on YouTube.
 </p>
 
 > **Stand Dezember 2026 (Branch `modernize-2026`):** Die Ordner unten zeigen den Stand der Videos von 2024.
@@ -36,11 +30,15 @@ AI agents can be very powerful without having to create a lot of code. That does
 to create more complex applications to tie together many different agents to accomplish truly incredible things!
 That's where we'll be heading with this masterclass and I really look forward to it!
 
-Below is a very basic diagram just to get an idea of what an AI agent looks like:
+At its core, an AI agent is a loop:
 
-<div align="center" style="margin-top: 25px;margin-bottom:25px">
-<img width="700" alt="Trainers Ally LangGraph graph" src="https://i.imgur.com/ChRoV8W.png">
-</div>
+```
+User ─▶ LLM ─▶ tool call? ──yes──▶ run tool ──▶ result back to LLM (repeat)
+                   │
+                   no
+                   ▼
+                 answer
+```
 
 <br/>
 

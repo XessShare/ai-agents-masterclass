@@ -33,7 +33,7 @@ quellen:
 **Modelle für Tool-Calling** (Herstellerangaben, *selbst testen*): Qwen3.x-Familie, gpt-oss-20b/120b (Apache 2.0), Gemma 4, GLM-4.7-Flash.
 Faustregel: unter etwa 7B Parametern werden mehrstufige Tool-Ketten unzuverlässig. Mit 8–32B anfangen.
 
-**Wichtig für `local-ai-packaged`:** Flowise ist archiviert (LP-06). Den Dienst aus dem Compose-Stack entfernen oder bewusst auf einer festen Version mit bekannten CVEs belassen.
+**Umgesetzt in `local-ai-packaged` (Branch `modernize-2026`, 2026-12-03):** Flowise ist archiviert (LP-06) und wurde aus dem Compose-Stack entfernt. Ollama, Postgres und Qdrant sind nur noch über `127.0.0.1` erreichbar.
 
 ## Übung
 `llama3-function-calling-agent` auf ein aktuelles Qwen3-Modell in Ollama umstellen und die Trefferquote bei 20 Tool-Aufrufen gegen Claude vergleichen.

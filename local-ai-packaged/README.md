@@ -1,10 +1,16 @@
 # Self-hosted AI starter kit (by the n8n team)
 
+> **Stand Dezember 2026 (Branch `modernize-2026`):**
+> - **Flowise wurde entfernt.** Das Projekt ist seit August 2026 archiviert und bekommt keine Sicherheitsupdates mehr (End of Life am 31.08.2026, siehe [TR-021](../bibliothek/20-tools/TR-000-tool-radar.md)). Die alten Flowise-Exporte sind in der Git-Historie erhalten (Commit `3456e09`).
+>   Ersatz: n8n für Trigger und Integrationen, Agenten-Logik in Code ([LP-06](../bibliothek/10-lernpfad/LP-06-no-low-code.md)).
+> - **Ollama, Postgres und Qdrant lauschen nur noch auf `127.0.0.1`.** Die Ollama-API hat keinen Login. Die Container untereinander erreichen sich weiter über das Docker-Netz (`http://ollama:11434` usw.).
+> - Open WebUI hat eine eigene Lizenz mit Branding-Klausel ab 50 Nutzern. Vor dem Firmeneinsatz lesen ([TR-030](../bibliothek/20-tools/TR-000-tool-radar.md)).
+
 **Self-hosted AI Starter Kit** is an open, docker compose template that
 quickly bootstraps a fully featured Local AI and Low Code development
 environment including Open WebUI for an interface to chat with your N8N agents. 
 
-This is Cole's version with a couple of improvements and the addition of Open WebUI and Flowise! 
+This version adds Open WebUI to the original n8n starter kit.
 Also, the local RAG AI Agent workflow from the video will be automatically in your 
 n8n instance if you use this setup instead of the base one provided by n8n!
 
@@ -28,9 +34,6 @@ and run the latest local LLMs
 
 ✅ [**Open WebUI**](https://openwebui.com/) - ChatGPT-like interface to
 privately interact with your local models and N8N agents
-
-✅ [**Flowise**](https://flowiseai.com/) - No/low code AI agent
-builder that pairs very well with n8n
 
 ✅ [**Qdrant**](https://qdrant.tech/) - Open-source, high performance vector
 store with an comprehensive API

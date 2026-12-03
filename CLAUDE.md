@@ -25,7 +25,7 @@ streamlit run <script>.py               # any script that imports streamlit (mos
 Scripts load config via `python-dotenv` from the folder's `.env`, so run them from inside their folder.
 
 Other project types:
-- `local-ai-packaged/` — Docker Compose stack (n8n, Ollama, Open WebUI, Flowise, Qdrant, Postgres): `docker compose --profile cpu up` or `--profile gpu-nvidia up` (plain `docker compose up` on Mac/no Ollama container). See its README.
+- `local-ai-packaged/` — Docker Compose stack (n8n, Ollama, Open WebUI, Qdrant, Postgres; Flowise removed on `modernize-2026`, Ollama/Postgres/Qdrant bound to 127.0.0.1): `docker compose --profile cpu up` or `--profile gpu-nvidia up` (plain `docker compose up` on Mac/no Ollama container). See its README.
 - `v0-agent-frontend/v0-agent-frontend/` — Next.js + Supabase auth: `npm run dev | build | lint`; env in `.env.local.example`.
 - `gohighlevel-saas-backend/functions/` — Firebase Cloud Functions (Node 18): `npm run serve` (emulator), `npm run deploy`.
 - `n8n-*`, `supabase-n8n-rag-agent/`, `9-n8n-rag-agent/` etc. — `.json` files are n8n workflow exports to import into n8n, not code to run. The accompanying Python/Streamlit files call these workflows via webhook.

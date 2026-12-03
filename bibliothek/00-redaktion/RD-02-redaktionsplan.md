@@ -17,7 +17,7 @@ Jede Zeile ist **ein Thema**, das in alle Formate ausgespielt wird. Die Reihenfo
 | 1 | Der erste Agent 2026 – was sich seit 2024 geändert hat | LP-01 | `11-claude-agent-2026` | NL-001 | YT-E01 | Entwurf fertig |
 | 2 | Was 2026 gestorben ist (Flowise, AutoGen, LangServe, Swarm) | LP-06/07/09 | – | NL-002 | YT-E02 | Entwurf fertig |
 | 3 | Vom API-Wrapper zu MCP | LP-03 | Ordner 4 migrieren | NL-003 | YT-E03 | offen |
-| 4 | Lokaler KI-Stack 2026 (ohne Flowise) | LP-08 | `local-ai-packaged` aktualisieren | NL-004 | YT-E04 | offen |
+| 4 | Lokaler KI-Stack 2026 (ohne Flowise) | LP-08 | `local-ai-packaged` aktualisieren | NL-004 | YT-E04 | Code fertig, Texte offen |
 | 5 | RAG richtig messen | LP-04 + LP-12 | Ordner 5 + Evals | NL-005 | YT-E05 | offen |
 | 6 | Kosten: Router vs. `effort` | LP-11 | `cost-saving-ai-router` | NL-006 | YT-E06 | offen |
 | 7 | Sicherheit: Prompt Injection & Freigaben | LP-13 | Ordner 11 + Freigabe | NL-007 | YT-E07 | offen |
