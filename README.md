@@ -13,6 +13,11 @@
   Click the image or link above to go to the masterclass on YouTube.
 </p>
 
+> **Stand Dezember 2026 (Branch `modernize-2026`):** Die Ordner unten zeigen den Stand der Videos von 2024.
+> Was davon heute noch gilt, was ersetzt wurde und welche Tools geprüft sind, steht in der **[Bibliothek](bibliothek/README.md)**
+> ([Index](bibliothek/INDEX.md) · [Tool-Radar](bibliothek/20-tools/TR-000-tool-radar.md)).
+> Das aktuelle Einstiegsbeispiel liegt in **[`11-claude-agent-2026`](11-claude-agent-2026/README.md)**.
+
 <p align="center" style="margin-top: 25px">
   <a href="#what-are-ai-agents"><strong>What are AI Agents?</strong></a> ·
   <a href="#how-this-repo-works"><strong>How this Repo Works</strong></a> ·
