@@ -13,3 +13,5 @@ node_modules
 venv
 venv2
 *.db
+# Laufzeitdaten des Beispiel-Agenten
+11-claude-agent-2026/tasks.json

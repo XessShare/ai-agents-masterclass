@@ -13,7 +13,7 @@ This project implements a web search agent using Pydantic AI and the Brave Searc
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/coleam00/ai-agents-masterclass.git
+git clone https://github.com/XessShare/ai-agents-masterclass.git
 cd ai-agents-masterclass/pydantic-ai
 ```
 

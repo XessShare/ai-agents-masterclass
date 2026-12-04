@@ -1,20 +1,26 @@
 # Self-hosted AI starter kit (by the n8n team)
 
+> **Stand Dezember 2026 (Branch `modernize-2026`):**
+> - **Flowise wurde entfernt.** Das Projekt ist seit August 2026 archiviert und bekommt keine Sicherheitsupdates mehr (End of Life am 31.08.2026, siehe [TR-021](../bibliothek/20-tools/TR-000-tool-radar.md)). Die alten Flowise-Exporte sind in der Git-Historie erhalten (Commit `3456e09`).
+>   Ersatz: n8n für Trigger und Integrationen, Agenten-Logik in Code ([LP-06](../bibliothek/10-lernpfad/LP-06-no-low-code.md)).
+> - **Ollama, Postgres und Qdrant lauschen nur noch auf `127.0.0.1`.** Die Ollama-API hat keinen Login. Die Container untereinander erreichen sich weiter über das Docker-Netz (`http://ollama:11434` usw.).
+> - Open WebUI hat eine eigene Lizenz mit Branding-Klausel ab 50 Nutzern. Vor dem Firmeneinsatz lesen ([TR-030](../bibliothek/20-tools/TR-000-tool-radar.md)).
+
 **Self-hosted AI Starter Kit** is an open, docker compose template that
 quickly bootstraps a fully featured Local AI and Low Code development
 environment including Open WebUI for an interface to chat with your N8N agents. 
 
-This is Cole's version with a couple of improvements and the addition of Open WebUI and Flowise! 
+This version adds Open WebUI to the original n8n starter kit.
 Also, the local RAG AI Agent workflow from the video will be automatically in your 
 n8n instance if you use this setup instead of the base one provided by n8n!
 
 [Original Local AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit)
 
-Download my N8N + OpenWebUI integration [directly on the Open WebUI site.](https://openwebui.com/f/coleam/n8n_pipe/) (more instructions below)
+The n8n + Open WebUI integration is included as [`n8n_pipe.py`](n8n_pipe.py) (instructions below).
 
 ![n8n.io - Screenshot](https://raw.githubusercontent.com/n8n-io/self-hosted-ai-starter-kit/main/assets/n8n-demo.gif)
 
-Curated by <https://github.com/n8n-io> and <https://github.com/coleam00>, it combines the self-hosted n8n
+Based on the starter kit by <https://github.com/n8n-io>, it combines the self-hosted n8n
 platform with a curated list of compatible AI products and components to
 quickly get started with building self-hosted AI workflows.
 
@@ -29,9 +35,6 @@ and run the latest local LLMs
 ✅ [**Open WebUI**](https://openwebui.com/) - ChatGPT-like interface to
 privately interact with your local models and N8N agents
 
-✅ [**Flowise**](https://flowiseai.com/) - No/low code AI agent
-builder that pairs very well with n8n
-
 ✅ [**Qdrant**](https://qdrant.tech/) - Open-source, high performance vector
 store with an comprehensive API
 
@@ -43,7 +46,7 @@ Engineering world, handles large amounts of data safely.
 ### For Nvidia GPU users
 
 ```
-git clone https://github.com/coleam00/ai-agents-masterclass.git
+git clone https://github.com/XessShare/ai-agents-masterclass.git
 cd ai-agents-masterclass/local-ai-packaged
 docker compose --profile gpu-nvidia up
 ```
@@ -67,7 +70,7 @@ If you want to run Ollama on your mac, check the
 for installation instructions, and run the starter kit as follows:
 
 ```
-git clone https://github.com/coleam00/ai-agents-masterclass.git
+git clone https://github.com/XessShare/ai-agents-masterclass.git
 cd ai-agents-masterclass/local-ai-packaged
 docker compose up
 ```
@@ -78,7 +81,7 @@ by using `http://host.docker.internal:11434/` as the host.
 ### For everyone else
 
 ```
-git clone https://github.com/coleam00/ai-agents-masterclass.git
+git clone https://github.com/XessShare/ai-agents-masterclass.git
 cd ai-agents-masterclass/local-ai-packaged
 docker compose --profile cpu up
 ```
@@ -116,8 +119,6 @@ You’ll only have to do this once. You are NOT creating an account with Open We
 setup here, it is only a local account for your instance!
 8. Go to Workspace -> Functions -> Add Function -> Give name + description then paste in
 the code from `n8n_pipe.py`
-
-   The function is also [published here on Open WebUI's site](https://openwebui.com/f/coleam/n8n_pipe/).
 
 9. Click on the gear icon and set the n8n_url to the production URL for the webhook
 you copied in a previous step.
@@ -176,7 +177,7 @@ and nodes. If you run into an issue, go to [support](#support).
 
 ## 🎥 Video walkthrough
 
-- [Cole's Guide to the Local AI Starter Kit](https://youtu.be/V_0dNE-H2gw)
+- Lernmodul [LP-08 – Lokale Modelle](../bibliothek/10-lernpfad/LP-08-lokale-modelle.md); das Video dazu ist als YT-E04 im [Redaktionsplan](../bibliothek/00-redaktion/RD-02-redaktionsplan.md).
 
 ## 🛍️ More AI templates
 
